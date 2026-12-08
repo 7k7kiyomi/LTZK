@@ -1,0 +1,49 @@
+# Local configuration and credentials
+.env.*
+!.env.example
+source.env
+database.ini
+data_catalog_connection.ini
+user_login.ini
+*.pem
+*.key
+# Build output and machine settings
+.vs/
+*.vcxproj.user
+*.obj
+*.pdb
+*.dll
+*.exe
+*.lib
+*.exp
+*.tlog
+*.bak*
+*.zip
+GeneratedFiles/
+*.dir/
+x64/
+Debug/
+Release/
+tmp/
+# Warehouse outputs
+var/
+.venv/
+__pycache__/
+*.pyc
+.env
+*.ini
+*.log
+*.sqlite
+*.parquet
+.run.lock
+spark-warehouse/
+metastore_db/
+derby.log
+review/source-copy-manifest.json
+
+# Development-only records and installed packages
+node_modules/
+review/
+docs/superpowers/
+catalog_gdb_icon_diagnostics/
+*.docx

@@ -1,0 +1,64 @@
+{
+  "synthetic": true,
+  "metrics": {
+    "archived_count": 772,
+    "cancelled_count": 709,
+    "completed_count": 1533,
+    "completion_rate": 0.66914011348756,
+    "eligible_count": 2291,
+    "service_count": 3000
+  },
+  "bitmap": {
+    "action_users": {
+      "download": 199,
+      "update": 198,
+      "view": 199
+    },
+    "counts": {
+      "units": {
+        "daily_distinct_sum": 734,
+        "distinct_count": 40,
+        "sql_count": 40,
+        "union_hex": "0xffffffffff"
+      },
+      "users": {
+        "daily_distinct_sum": 2316,
+        "distinct_count": 200,
+        "sql_count": 200,
+        "union_hex": "0xffffffffffffffffffffffffffffffffffffffffffffffffff"
+      }
+    },
+    "end": "2026-03-01",
+    "matches_sql": true,
+    "start": "2026-01-31",
+    "view_and_download": 198,
+    "view_without_download": 1
+  },
+  "quality": {
+    "input_rows": 9903,
+    "rejected": 2,
+    "warnings": 1,
+    "tables": {
+      "audit_log": {
+        "input_rows": 6000,
+        "reject_rate": 0.0,
+        "rejected": 0
+      },
+      "product_metadata": {
+        "input_rows": 300,
+        "reject_rate": 0.0,
+        "rejected": 0
+      },
+      "service_records": {
+        "input_rows": 3003,
+        "reject_rate": 0.000666000666000666,
+        "rejected": 2
+      },
+      "version_records": {
+        "input_rows": 600,
+        "reject_rate": 0.0,
+        "rejected": 0
+      }
+    }
+  }
+}
